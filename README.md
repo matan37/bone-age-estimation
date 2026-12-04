@@ -87,7 +87,7 @@ The official test set has no labels in this release, so 15% of the training data
 
 ## How to run
 
-### Kaggle Notebook (free GPU)
+### Kaggle Notebook
 1. New notebook → **Add Input** → `kmader/rsna-bone-age` → **Accelerator: GPU**, **Internet: On**
 2. Get this code into `/kaggle/working` (git clone, or upload it as a dataset)
 3. Run:
